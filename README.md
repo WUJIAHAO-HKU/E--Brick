@@ -1,6 +1,8 @@
 # E²-Brick
 
-E²-Brick continues a supplied four-brick assembly using a caption, category, and a frozen BrickGPT model. It transfers construction order from retrieved training demonstrations, ranks checked continuation proposals, and can restore a suffix before installing a different program. Each retained prefix is independently replayed.
+E²-Brick generates brick structures by extending a supplied partial assembly, using a caption, category, and a frozen BrickGPT model. The paper's experiments and this implementation start with exactly four supplied bricks. The default generation budget allows up to 96 additional retained placements.
+
+The method transfers construction order from retrieved training demonstrations, ranks checked continuation proposals, and can restore a suffix before installing a different program. Each retained prefix is independently replayed.
 
 This repository implements E²-Brick on StableText2Brick and BrickGPT. It includes the shared executor, the linear preference head and its training workflow, the cached BrickGPT and upstream-policy controls, order and restoration controls, and the adapted STABLE checkpoint runner.
 
@@ -81,7 +83,7 @@ e2brick fit-preference data/collection_protocol.json --train-objects data/train_
 
 ## Inference and evaluation
 
-An inference query provides `id`, `family` (`chair`, `table`, `bench` or `guitar`), `caption`, and four `prefix` placements. Provide `object_id` when querying a known training object so retrieval can exclude that object. `root` and `group` are optional identifiers for the trace. The query file is a JSON list.
+An inference query provides `id`, `family` (`chair`, `table`, `bench` or `guitar`), `caption`, and exactly four starting placements in `prefix`. Provide `object_id` when querying a known training object so retrieval can exclude that object. `root` and `group` are optional identifiers for the trace. The query file is a JSON list.
 
 ```bash
 e2brick qualify data/queries.json --output data/qualified_queries.json
