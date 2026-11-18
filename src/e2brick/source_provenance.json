@@ -1,0 +1,55 @@
+{
+  "src/e2brick/collection.py": {
+    "work/trajectory_policy_20261111_v3/collect_policy.py": "c7a0371d60909617f6856f5411d1a10b971a19a18b48527788936315fb61d7b6"
+  },
+  "src/e2brick/demonstrations.py": {
+    "work/object_experience_20261111_v1/collect_runtime.py": "b8818eea7e79d1db1058e77bb25fed1b786c82c7e47a2cbd961ac160d672c62b"
+  },
+  "src/e2brick/factorial_runtime.py": {
+    "work/efficiency_factorial_20261111_v1/factorial_runtime.py": "34b50f24c7bb68bc2fd62c95d5554747f401cb660ae2d0d81fc14041f5da4db0"
+  },
+  "src/e2brick/geometry_eval.py": {
+    "work/trajectory_policy_test_20261111_v2/geometry_eval.py": "2e5cd51be7321543095ba903d06c91a05a7f44f973e0d4fa054733403b14ffb4"
+  },
+  "src/e2brick/goal_prior.py": {
+    "work/trajectory_policy_test_20261111_v2/goal_prior.py": "e8589a7a013fac5448495cd1e827094446b7decb948d661f772918aaa1090a3f"
+  },
+  "src/e2brick/legal_actions.py": {
+    "work/train_replenish_20261107_v1/vendor/contact_safe_decode.py": "a2fb073486861e068f700a125f4e1d7a50d603490eaea225ce60ddaa610f8ec6"
+  },
+  "src/e2brick/original_adapter.py": {
+    "work/efficiency_external_20261111_v1/original_adapter.py": "adbd438812d9f96b979aec53df44db5528c3342ed69fcb24ff1c8d83efa4e2c2"
+  },
+  "src/e2brick/physics.py": {
+    "BrickGPT/research/ex_brick_v1/ex_brick.py": "8373ea4fd2331e355c23cee52d5b12dc0589714ff80d22d639e058d33d491d56",
+    "work/experience_lookahead_20261107_v1/experience.py": "002b4bee368c7c9cfdc23728f17fd57c89f0b2bbfce3d9202780f516d7981d1a",
+    "work/train_replenish_20261107_v1/replenish.py": "888eb272bc7e5354c4db48e2d79e31fb5e988edd204debdc3bf92d79e722cfb9",
+    "work/train_replenish_20261107_v1/vendor/collect_prompt_followup.py": "b313089704dfd50d413553e6e204343aa042203922d038a0701657851fbf7310"
+  },
+  "src/e2brick/prefix_adapter.py": {
+    "work/prefix_checked_20261112_v1/prefix_adapter.py": "c657079a14be0c9b5fbb1249db0cf9cf220666054de1ad0c70153cf2e122deab"
+  },
+  "src/e2brick/runtime_support.py": {
+    "BrickGPT/research/ex_brick_v1/verify.py": "e6e9471d95f8b9c92675f0fb2009d04a84484f22fedba07fdd785baee7f00ccb",
+    "work/train_replenish_20261107_v1/vendor/collect_prompt_followup.py": "b313089704dfd50d413553e6e204343aa042203922d038a0701657851fbf7310",
+    "work/trajectory_policy_test_20261111_v2/adaptive_runtime.py": "1caa30eceeb0012ccf93ad524344dbddde1cfb53b58a952652444e06d076f48d",
+    "work/trajectory_policy_test_20261111_v2/base_runtime.py": "4558237af9fd44e93431e3b641a0af7747576adc058f7cb6f6b91493e94b48c6",
+    "work/trajectory_policy_test_20261111_v2/independent_runtime.py": "d89faa5996d57d05b7ad6d02928e2a70951db21dcb63990f6da15825c2ec63de",
+    "work/trajectory_policy_test_20261111_v2/test_runtime.py": "7c47b19febede9d794459668bad9b2bade0e7789f9895b3c7858406061d09648"
+  },
+  "src/e2brick/scip/activate.py": {
+    "BrickGPT/adapters/scip/activate.py": "a8e4a02bc24893fa983f68df4f5a25a4d9a3a8cda85a8a859b42a65ac7bc6922"
+  },
+  "src/e2brick/scip/backend.py": {
+    "BrickGPT/adapters/scip/backend.py": "1ce7b5d664eea60e254ef751af32eaa23b0981c8720a49c522dea313038f3472"
+  },
+  "src/e2brick/stable_baseline.py": {
+    "work/efficiency_external_20261111_v1/run_stable.py": "c6b8cd0690acbb18badead87ce13f79b0f4ceabefb709a487a12cd2fe4a7665e"
+  },
+  "src/e2brick/trajectory_policy.py": {
+    "work/trajectory_policy_test_20261111_v2/trajectory_policy.py": "8464d1d187e15cbe0396bb23470b6a7e15f3792ca2bf11a38ddc56b46ab0e1c3"
+  },
+  "src/e2brick/trajectory_runtime.py": {
+    "work/trajectory_policy_test_20261111_v2/trajectory_runtime.py": "e73af92b8404b694ef467e92842d0749121f3e600f45d79946cd17c4785f95bc"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "model_identity": {
+    "model": "AvaLovelace/BrickGPT",
+    "adapter_revision": "19737def7bfe5950b2a466825ad7c6d74b7eafe3",
+    "base_revision": "9213176726f574b556790deb65791e0c5aa438b6",
+    "adapter_sha256": "83a85058ec3e023ca41845594a204555cd2576e5436cb701fc475b495c21fd8a",
+    "tokenizer_sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
+  },
+  "upstream_hashes": {
+    "src/brickgpt/models/brickgpt.py": "feb8bacad20e8c60428e2f9795e391c83fad43ddefbee6b68138c4d8b8fc9f6a",
+    "src/brickgpt/models/llm.py": "79e98bd127d50a09c2337d3f0bbc04d07adc83f1026d3260bcec4fc2e3852983",
+    "src/brickgpt/data/brick_structure.py": "f1987c3a9f3ce64b4e14c70c48ad4bd674903e2673c811ede56be34cde0e13ac",
+    "src/brickgpt/data/brick_library.json": "e23b7a818c410eaaca139a0e024faf443c3c4137c24f99305df88c8d402b0425",
+    "src/brickgpt/stability_analysis/stability_analysis.py": "1dd9b45b6785d29dc4bc8d2be5ef6706e9fa51a2b04deed0b4fe88db723baf38",
+    "src/brickgpt/stability_analysis/connectivity_analysis.py": "4e4abd8352b40162ae70f82c3aea8b56b2157dc64bb7de3d9025469013416e3d"
+  },
+  "brickgpt_commit": "da01aab83f646a700e2270b66b4c00180523448b",
+  "dataset_revision": "fd4c7b12cf925325665b7d1117615a18f1296b7a",
+  "stable_assets": {
+    "repository": "miniHui/STABLE",
+    "revision": "0777d14f16c632c614412666bcee6f426ffc8e94",
+    "files": {
+      "chat_template.jinja": {
+        "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+        "bytes": 7755
+      },
+      "config.json": {
+        "sha256": "cfd068d379359fbb3085a817057e8a68226598da9562aada4c3b17a730c50807",
+        "bytes": 1792
+      },
+      "generation_config.json": {
+        "sha256": "63fd194ac4d91d80e0855da66a511b0f4ac3c77bb2ce70c8173a09bab9b1dd10",
+        "bytes": 163
+      },
+      "model.safetensors": {
+        "sha256": "e504e51ccebf2fb9c876a2e1da551bcb13d5110dc0b4b62e5e098065ae273ad1",
+        "bytes": 4780810864
+      },
+      "README.md": {
+        "sha256": "b46bc1b246891b29c2eea5083c2fbdf3822918306f67cb4d3db418a96f8eb67b",
+        "bytes": 2098
+      },
+      "tokenizer.json": {
+        "sha256": "547a658514e17c019c67b63c1c8ad0b57239d96b04f20cf1fa421827961631a5",
+        "bytes": 19989511
+      },
+      "tokenizer_config.json": {
+        "sha256": "83febe739ecefd99f984f546dfdc10149cedf293b9ee0291b99894341188b613",
+        "bytes": 1098
+      }
+    },
+    "download_complete": true
+  },
+  "stable_source_commit": "a42b0c810b62e6e269829b7e52b6d90d19214de1"
+}

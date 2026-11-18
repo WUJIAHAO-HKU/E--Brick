@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "e2brick"
+version = "0.1.0"
+description = "Experience-guided exploration and early rollback for brick generation"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = ["numpy==1.26.4"]
+
+[project.optional-dependencies]
+data = ["pyarrow==17.0.0"]
+brickgpt = [
+    "brickgpt @ git+https://github.com/AvaLovelace1/BrickGPT.git@da01aab83f646a700e2270b66b4c00180523448b",
+    "bpy==4.4.0",
+    "gurobipy==12.0.2",
+    "huggingface-hub==0.31.1",
+    "peft==0.15.2",
+    "pyscipopt==6.2.1",
+    "torch==2.7.0",
+    "transformers==4.51.3",
+]
+
+[project.scripts]
+e2brick = "e2brick.cli:main"
+
+[tool.setuptools.package-data]
+e2brick = ["*.json"]
+
+[tool.black]
+line-length = 100
